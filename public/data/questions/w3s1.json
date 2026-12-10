@@ -94,8 +94,7 @@
       ],
       "topicId": "cholinergics-and-anticholinergics-1-2",
       "topicName": "Cholinergics and Anticholinergics - 1/2",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph25-003",
@@ -239,8 +238,7 @@
       ],
       "topicId": "cholinergics-and-anticholinergics-1-2",
       "topicName": "Cholinergics and Anticholinergics - 1/2",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph25-006",
@@ -287,8 +285,7 @@
       ],
       "topicId": "cholinergics-and-anticholinergics-1-2",
       "topicName": "Cholinergics and Anticholinergics - 1/2",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph25-007",
@@ -383,8 +380,7 @@
       ],
       "topicId": "cholinergics-and-anticholinergics-1-2",
       "topicName": "Cholinergics and Anticholinergics - 1/2",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph25-009",
@@ -431,8 +427,7 @@
       ],
       "topicId": "cholinergics-and-anticholinergics-1-2",
       "topicName": "Cholinergics and Anticholinergics - 1/2",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph25-010",
@@ -527,8 +522,7 @@
       ],
       "topicId": "cholinergics-and-anticholinergics-1-2",
       "topicName": "Cholinergics and Anticholinergics - 1/2",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph25-012",
@@ -621,8 +615,7 @@
       ],
       "topicId": "cholinergics-and-anticholinergics-2-2",
       "topicName": "Cholinergics and Anticholinergics-2/2",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph26-002",
@@ -764,8 +757,7 @@
       ],
       "topicId": "cholinergics-and-anticholinergics-2-2",
       "topicName": "Cholinergics and Anticholinergics-2/2",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph26-005",
@@ -860,8 +852,7 @@
       ],
       "topicId": "cholinergics-and-anticholinergics-2-2",
       "topicName": "Cholinergics and Anticholinergics-2/2",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph26-007",
@@ -1097,8 +1088,7 @@
       ],
       "topicId": "cholinergics-and-anticholinergics-2-2",
       "topicName": "Cholinergics and Anticholinergics-2/2",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph26-012",
@@ -1191,8 +1181,7 @@
       ],
       "topicId": "principles-of-antibacterial-drugs",
       "topicName": "Principles of Antibacterial Drugs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph35-002",
@@ -1285,8 +1274,7 @@
       ],
       "topicId": "principles-of-antibacterial-drugs",
       "topicName": "Principles of Antibacterial Drugs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph35-004",
@@ -1428,8 +1416,7 @@
       ],
       "topicId": "principles-of-antibacterial-drugs",
       "topicName": "Principles of Antibacterial Drugs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph35-007",
@@ -1522,8 +1509,7 @@
       ],
       "topicId": "principles-of-antibacterial-drugs",
       "topicName": "Principles of Antibacterial Drugs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph35-009",
@@ -1569,8 +1555,7 @@
       ],
       "topicId": "principles-of-antibacterial-drugs",
       "topicName": "Principles of Antibacterial Drugs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph35-010",
@@ -1616,8 +1601,7 @@
       ],
       "topicId": "principles-of-antibacterial-drugs",
       "topicName": "Principles of Antibacterial Drugs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph35-011",
@@ -1662,8 +1646,7 @@
       ],
       "topicId": "principles-of-antibacterial-drugs",
       "topicName": "Principles of Antibacterial Drugs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph35-012",
@@ -1993,8 +1976,7 @@
       ],
       "topicId": "beta-lactam-antibiotics-penicillins-carbapenems",
       "topicName": "β-lactam Antibiotics (Penicillins & Carbapenems)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph36-007",
@@ -2041,8 +2023,7 @@
       ],
       "topicId": "beta-lactam-antibiotics-penicillins-carbapenems",
       "topicName": "β-lactam Antibiotics (Penicillins & Carbapenems)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph36-008",
@@ -2186,8 +2167,7 @@
       ],
       "topicId": "beta-lactam-antibiotics-penicillins-carbapenems",
       "topicName": "β-lactam Antibiotics (Penicillins & Carbapenems)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph36-011",

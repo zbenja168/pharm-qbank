@@ -143,8 +143,7 @@
       ],
       "topicId": "nitrates",
       "topicName": "Nitrates",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph21-004",
@@ -290,8 +289,7 @@
       ],
       "topicId": "nitrates",
       "topicName": "Nitrates",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph21-007",
@@ -435,8 +433,7 @@
       ],
       "topicId": "nitrates",
       "topicName": "Nitrates",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph21-010",
@@ -483,8 +480,7 @@
       ],
       "topicId": "nitrates",
       "topicName": "Nitrates",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph21-011",
@@ -866,8 +862,7 @@
       ],
       "topicId": "pde-5-inhibitors",
       "topicName": "PDE-5 Inhibitors",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph22-007",
@@ -1009,8 +1004,7 @@
       ],
       "topicId": "pde-5-inhibitors",
       "topicName": "PDE-5 Inhibitors",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph22-010",
@@ -1057,8 +1051,7 @@
       ],
       "topicId": "pde-5-inhibitors",
       "topicName": "PDE-5 Inhibitors",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph22-011",
@@ -1295,8 +1288,7 @@
       ],
       "topicId": "protein-synthesis-inhibitor-1-of-2-mechanisms-of-action",
       "topicName": "Protein Synthesis Inhibitor-1 of 2: Mechanisms of Action",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph39-004",
@@ -1485,8 +1477,7 @@
       ],
       "topicId": "protein-synthesis-inhibitor-1-of-2-mechanisms-of-action",
       "topicName": "Protein Synthesis Inhibitor-1 of 2: Mechanisms of Action",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph39-008",
@@ -1533,8 +1524,7 @@
       ],
       "topicId": "protein-synthesis-inhibitor-1-of-2-mechanisms-of-action",
       "topicName": "Protein Synthesis Inhibitor-1 of 2: Mechanisms of Action",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph39-009",
@@ -1627,8 +1617,7 @@
       ],
       "topicId": "protein-synthesis-inhibitor-1-of-2-mechanisms-of-action",
       "topicName": "Protein Synthesis Inhibitor-1 of 2: Mechanisms of Action",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph39-011",
@@ -1675,8 +1664,7 @@
       ],
       "topicId": "protein-synthesis-inhibitor-1-of-2-mechanisms-of-action",
       "topicName": "Protein Synthesis Inhibitor-1 of 2: Mechanisms of Action",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph39-012",
@@ -1722,8 +1710,7 @@
       ],
       "topicId": "protein-synthesis-inhibitor-1-of-2-mechanisms-of-action",
       "topicName": "Protein Synthesis Inhibitor-1 of 2: Mechanisms of Action",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph40-001",
@@ -2062,8 +2049,7 @@
       ],
       "topicId": "protein-synthesis-inhibitors-2-of-2-adverse-drug-reaction",
       "topicName": "Protein Synthesis Inhibitors-2 of 2: Adverse Drug Reaction",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph40-008",
@@ -2160,8 +2146,7 @@
       ],
       "topicId": "protein-synthesis-inhibitors-2-of-2-adverse-drug-reaction",
       "topicName": "Protein Synthesis Inhibitors-2 of 2: Adverse Drug Reaction",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph40-010",
@@ -2208,8 +2193,7 @@
       ],
       "topicId": "protein-synthesis-inhibitors-2-of-2-adverse-drug-reaction",
       "topicName": "Protein Synthesis Inhibitors-2 of 2: Adverse Drug Reaction",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph40-011",

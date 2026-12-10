@@ -94,8 +94,7 @@
       ],
       "topicId": "antiemetics",
       "topicName": "Antiemetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph47-003",
@@ -238,8 +237,7 @@
       ],
       "topicId": "antiemetics",
       "topicName": "Antiemetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph47-006",
@@ -286,8 +284,7 @@
       ],
       "topicId": "antiemetics",
       "topicName": "Antiemetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph47-007",
@@ -429,8 +426,7 @@
       ],
       "topicId": "antiemetics",
       "topicName": "Antiemetics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph47-010",
@@ -811,8 +807,7 @@
       ],
       "topicId": "h1-blockers-antihistamines",
       "topicName": "H1 Blockers - Antihistamines",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph27-006",
@@ -954,8 +949,7 @@
       ],
       "topicId": "h1-blockers-antihistamines",
       "topicName": "H1 Blockers - Antihistamines",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph27-009",

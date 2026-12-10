@@ -238,8 +238,7 @@
       ],
       "topicId": "pharmacodynamics-1-receptor-agonists-and-antagonists",
       "topicName": "Pharmacodynamics 1: Receptor Agonists and Antagonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph05-006",
@@ -333,8 +332,7 @@
       ],
       "topicId": "pharmacodynamics-1-receptor-agonists-and-antagonists",
       "topicName": "Pharmacodynamics 1: Receptor Agonists and Antagonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph05-008",
@@ -522,8 +520,7 @@
       ],
       "topicId": "pharmacodynamics-1-receptor-agonists-and-antagonists",
       "topicName": "Pharmacodynamics 1: Receptor Agonists and Antagonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph05-012",
@@ -617,8 +614,7 @@
       ],
       "topicId": "pharmacokinetics-drug-absorption-and-distribution",
       "topicName": "Pharmacokinetics 1 of 3 - Drug Absorption and Distribution",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph01-002",
@@ -761,8 +757,7 @@
       ],
       "topicId": "pharmacokinetics-drug-absorption-and-distribution",
       "topicName": "Pharmacokinetics 1 of 3 - Drug Absorption and Distribution",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph01-005",
@@ -857,8 +852,7 @@
       ],
       "topicId": "pharmacokinetics-drug-absorption-and-distribution",
       "topicName": "Pharmacokinetics 1 of 3 - Drug Absorption and Distribution",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph01-007",
@@ -905,8 +899,7 @@
       ],
       "topicId": "pharmacokinetics-drug-absorption-and-distribution",
       "topicName": "Pharmacokinetics 1 of 3 - Drug Absorption and Distribution",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph01-008",
@@ -1142,8 +1135,7 @@
       ],
       "topicId": "pharmacokinetics-drug-absorption-and-distribution",
       "topicName": "Pharmacokinetics 1 of 3 - Drug Absorption and Distribution",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph02-001",
@@ -1669,8 +1661,7 @@
       ],
       "topicId": "drug-metabolism-and-excretion",
       "topicName": "Pharmacokinetics 1 (2 of 3): Drug Metabolism and Excretion",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph02-012",
@@ -1718,8 +1709,7 @@
       ],
       "topicId": "drug-metabolism-and-excretion",
       "topicName": "Pharmacokinetics 1 (2 of 3): Drug Metabolism and Excretion",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph03-001",
@@ -1815,8 +1805,7 @@
       ],
       "topicId": "pharmacokinetics-ph-and-pka",
       "topicName": "Pharmacokinetics: pH and pKa",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph03-003",
@@ -2244,8 +2233,7 @@
       ],
       "topicId": "pharmacokinetics-ph-and-pka",
       "topicName": "Pharmacokinetics: pH and pKa",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph03-012",
@@ -2386,8 +2374,7 @@
       ],
       "topicId": "nonopioid-analgesics-nsaids",
       "topicName": "Nonopioid Analgesics - NSAIDs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph04-003",
@@ -2577,8 +2564,7 @@
       ],
       "topicId": "nonopioid-analgesics-nsaids",
       "topicName": "Nonopioid Analgesics - NSAIDs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph04-007",
@@ -2625,8 +2611,7 @@
       ],
       "topicId": "nonopioid-analgesics-nsaids",
       "topicName": "Nonopioid Analgesics - NSAIDs",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph04-008",

@@ -11,8 +11,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 6
+          "hyCount": 5,
+          "hyCoreCount": 3
         },
         {
           "id": "pharmacokinetics-drug-absorption-and-distribution",
@@ -21,8 +21,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 4
         },
         {
           "id": "drug-metabolism-and-excretion",
@@ -31,8 +31,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "pharmacokinetics-ph-and-pka",
@@ -41,8 +41,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 5
+          "hyCount": 5,
+          "hyCoreCount": 3
         },
         {
           "id": "nonopioid-analgesics-nsaids",
@@ -51,8 +51,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 6,
+          "hyCoreCount": 4
         }
       ],
       "week": 1,
@@ -70,8 +70,8 @@
           "coreCount": 14,
           "extraCount": 24,
           "questionCount": 38,
-          "hyCount": 14,
-          "hyCoreCount": 11
+          "hyCount": 8,
+          "hyCoreCount": 8
         },
         {
           "id": "pharmacodynamics-2-quantal-dose-response-and-therapeutic-index",
@@ -80,8 +80,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 11,
-          "hyCoreCount": 7
+          "hyCount": 3,
+          "hyCoreCount": 3
         },
         {
           "id": "nonopioid-analgesics-aspirin",
@@ -90,8 +90,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 1,
@@ -109,8 +109,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "pharmacodynamics-3-pharmacogenomics",
@@ -119,8 +119,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 3,
+          "hyCoreCount": 3
         },
         {
           "id": "nonopioid-analgesics-acetaminophen",
@@ -129,8 +129,8 @@
           "coreCount": 13,
           "extraCount": 24,
           "questionCount": 37,
-          "hyCount": 13,
-          "hyCoreCount": 9
+          "hyCount": 7,
+          "hyCoreCount": 6
         }
       ],
       "week": 1,
@@ -148,8 +148,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 3
+          "hyCount": 4,
+          "hyCoreCount": 1
         },
         {
           "id": "alpha-agonists",
@@ -158,8 +158,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 4,
+          "hyCoreCount": 3
         },
         {
           "id": "indirect-acting-sympathomimetics",
@@ -168,8 +168,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 2,
@@ -187,8 +187,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 4
         },
         {
           "id": "alpha1-adrenergic-blockers",
@@ -197,8 +197,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "acid-suppression-ppis-and-h2-receptor-antagonists",
@@ -207,8 +207,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "ssri-snri-medications",
@@ -217,8 +217,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 5,
+          "hyCoreCount": 5
         }
       ],
       "week": 2,
@@ -236,8 +236,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 4,
+          "hyCoreCount": 3
         },
         {
           "id": "antihyperlipidemic-drugs-statins",
@@ -246,8 +246,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "calcium-channel-blockers",
@@ -256,8 +256,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 2,
@@ -275,8 +275,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 4,
+          "hyCoreCount": 2
         },
         {
           "id": "cholinergics-and-anticholinergics-2-2",
@@ -285,8 +285,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 5,
+          "hyCoreCount": 5
         },
         {
           "id": "principles-of-antibacterial-drugs",
@@ -295,8 +295,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 11,
-          "hyCoreCount": 11
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "beta-lactam-antibiotics-penicillins-carbapenems",
@@ -305,8 +305,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 5
         }
       ],
       "week": 3,
@@ -324,8 +324,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 7
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "cephalosporins",
@@ -334,8 +334,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "vancomycin-and-bacitracin",
@@ -344,8 +344,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 3,
@@ -363,8 +363,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "pde-5-inhibitors",
@@ -373,8 +373,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "protein-synthesis-inhibitor-1-of-2-mechanisms-of-action",
@@ -383,8 +383,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 4,
+          "hyCoreCount": 4
         },
         {
           "id": "protein-synthesis-inhibitors-2-of-2-adverse-drug-reaction",
@@ -393,8 +393,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 3,
@@ -412,8 +412,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "opioid-agonists",
@@ -422,8 +422,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "opioid-antagonists",
@@ -432,8 +432,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 5,
+          "hyCoreCount": 4
         },
         {
           "id": "fluoroquinolones-dna-gyrase-inhibitors",
@@ -442,8 +442,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 4,
@@ -461,8 +461,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "metformin-glp-1-ra-and-sglt2-inhibitors-2026",
@@ -471,8 +471,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 10
+          "hyCount": 6,
+          "hyCoreCount": 6
         },
         {
           "id": "sulfonamides-folic-acid-synthesis-inhibitors",
@@ -481,8 +481,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 11
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 4,
@@ -500,8 +500,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 9
+          "hyCount": 6,
+          "hyCoreCount": 5
         },
         {
           "id": "h1-blockers-antihistamines",
@@ -510,8 +510,8 @@
           "coreCount": 12,
           "extraCount": 24,
           "questionCount": 36,
-          "hyCount": 12,
-          "hyCoreCount": 8
+          "hyCount": 6,
+          "hyCoreCount": 6
         }
       ],
       "week": 4,

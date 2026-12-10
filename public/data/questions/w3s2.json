@@ -47,8 +47,7 @@
       ],
       "topicId": "cholinesterase-inhibitors-and-reactivators",
       "topicName": "Cholinesterase Inhibitors and Reactivators",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph28-002",
@@ -331,8 +330,7 @@
       ],
       "topicId": "cholinesterase-inhibitors-and-reactivators",
       "topicName": "Cholinesterase Inhibitors and Reactivators",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph28-008",
@@ -665,8 +663,7 @@
       ],
       "topicId": "cephalosporins",
       "topicName": "Cephalosporins",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph37-003",
@@ -854,8 +851,7 @@
       ],
       "topicId": "cephalosporins",
       "topicName": "Cephalosporins",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph37-007",
@@ -949,8 +945,7 @@
       ],
       "topicId": "cephalosporins",
       "topicName": "Cephalosporins",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph37-009",
@@ -1093,8 +1088,7 @@
       ],
       "topicId": "cephalosporins",
       "topicName": "Cephalosporins",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph37-012",
@@ -1140,8 +1134,7 @@
       ],
       "topicId": "cephalosporins",
       "topicName": "Cephalosporins",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph38-001",
@@ -1426,8 +1419,7 @@
       ],
       "topicId": "vancomycin-and-bacitracin",
       "topicName": "Vancomycin and Bacitracin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph38-007",
@@ -1522,8 +1514,7 @@
       ],
       "topicId": "vancomycin-and-bacitracin",
       "topicName": "Vancomycin and Bacitracin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph38-009",
@@ -1569,8 +1560,7 @@
       ],
       "topicId": "vancomycin-and-bacitracin",
       "topicName": "Vancomycin and Bacitracin",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph38-010",

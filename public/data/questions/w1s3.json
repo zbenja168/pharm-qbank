@@ -423,8 +423,7 @@
       ],
       "topicId": "pharmacokinetics-3-loading-and-maintenance-dose",
       "topicName": "Pharmacokinetics-3: Loading and Maintenance Dose",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph09-010",
@@ -516,8 +515,7 @@
       ],
       "topicId": "pharmacokinetics-3-loading-and-maintenance-dose",
       "topicName": "Pharmacokinetics-3: Loading and Maintenance Dose",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph09-012",
@@ -611,8 +609,7 @@
       ],
       "topicId": "pharmacodynamics-3-pharmacogenomics",
       "topicName": "Pharmacodynamics 3 - Pharmacogenomics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph10-002",
@@ -755,8 +752,7 @@
       ],
       "topicId": "pharmacodynamics-3-pharmacogenomics",
       "topicName": "Pharmacodynamics 3 - Pharmacogenomics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph10-005",
@@ -945,8 +941,7 @@
       ],
       "topicId": "pharmacodynamics-3-pharmacogenomics",
       "topicName": "Pharmacodynamics 3 - Pharmacogenomics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph10-009",
@@ -1040,8 +1035,7 @@
       ],
       "topicId": "pharmacodynamics-3-pharmacogenomics",
       "topicName": "Pharmacodynamics 3 - Pharmacogenomics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph10-011",
@@ -1088,8 +1082,7 @@
       ],
       "topicId": "pharmacodynamics-3-pharmacogenomics",
       "topicName": "Pharmacodynamics 3 - Pharmacogenomics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph10-012",
@@ -1136,8 +1129,7 @@
       ],
       "topicId": "pharmacodynamics-3-pharmacogenomics",
       "topicName": "Pharmacodynamics 3 - Pharmacogenomics",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph11-001",
@@ -1232,8 +1224,7 @@
       ],
       "topicId": "nonopioid-analgesics-acetaminophen",
       "topicName": "Nonopioid Analgesics - Acetaminophen",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph11-003",
@@ -1280,8 +1271,7 @@
       ],
       "topicId": "nonopioid-analgesics-acetaminophen",
       "topicName": "Nonopioid Analgesics - Acetaminophen",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph11-004",
@@ -1472,8 +1462,7 @@
       ],
       "topicId": "nonopioid-analgesics-acetaminophen",
       "topicName": "Nonopioid Analgesics - Acetaminophen",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph11-008",

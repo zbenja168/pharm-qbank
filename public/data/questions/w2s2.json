@@ -239,8 +239,7 @@
       ],
       "topicId": "beta-agonists",
       "topicName": "β-Agonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph20-006",
@@ -287,8 +286,7 @@
       ],
       "topicId": "beta-agonists",
       "topicName": "β-Agonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph20-007",
@@ -382,8 +380,7 @@
       ],
       "topicId": "beta-agonists",
       "topicName": "β-Agonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph20-009",
@@ -524,8 +521,7 @@
       ],
       "topicId": "beta-agonists",
       "topicName": "β-Agonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph20-012",
@@ -810,8 +806,7 @@
       ],
       "topicId": "alpha1-adrenergic-blockers",
       "topicName": "α1-Adrenergic Blockers",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph17-006",
@@ -954,8 +949,7 @@
       ],
       "topicId": "alpha1-adrenergic-blockers",
       "topicName": "α1-Adrenergic Blockers",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph17-009",
@@ -1050,8 +1044,7 @@
       ],
       "topicId": "alpha1-adrenergic-blockers",
       "topicName": "α1-Adrenergic Blockers",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph17-011",
@@ -1145,8 +1138,7 @@
       ],
       "topicId": "alpha1-adrenergic-blockers",
       "topicName": "α1-Adrenergic Blockers",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph19-001",
@@ -1291,8 +1283,7 @@
       ],
       "topicId": "acid-suppression-ppis-and-h2-receptor-antagonists",
       "topicName": "Acid Suppression Drugs: PPIs and H2 Receptor Antagonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph19-004",
@@ -1389,8 +1380,7 @@
       ],
       "topicId": "acid-suppression-ppis-and-h2-receptor-antagonists",
       "topicName": "Acid Suppression Drugs: PPIs and H2 Receptor Antagonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph19-006",
@@ -1584,8 +1574,7 @@
       ],
       "topicId": "acid-suppression-ppis-and-h2-receptor-antagonists",
       "topicName": "Acid Suppression Drugs: PPIs and H2 Receptor Antagonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph19-010",
@@ -1825,8 +1814,7 @@
       ],
       "topicId": "ssri-snri-medications",
       "topicName": "SSRI & SNRI Medications",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph34-003",
@@ -1970,8 +1958,7 @@
       ],
       "topicId": "ssri-snri-medications",
       "topicName": "SSRI & SNRI Medications",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph34-006",
@@ -2114,8 +2101,7 @@
       ],
       "topicId": "ssri-snri-medications",
       "topicName": "SSRI & SNRI Medications",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph34-009",
@@ -2210,8 +2196,7 @@
       ],
       "topicId": "ssri-snri-medications",
       "topicName": "SSRI & SNRI Medications",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph34-011",
@@ -2258,8 +2243,7 @@
       ],
       "topicId": "ssri-snri-medications",
       "topicName": "SSRI & SNRI Medications",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph34-012",

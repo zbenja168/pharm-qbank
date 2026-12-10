@@ -47,8 +47,7 @@
       ],
       "topicId": "steroids",
       "topicName": "Steroids (Corticosteroids)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph13-002",
@@ -95,8 +94,7 @@
       ],
       "topicId": "steroids",
       "topicName": "Steroids (Corticosteroids)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph13-003",
@@ -382,8 +380,7 @@
       ],
       "topicId": "steroids",
       "topicName": "Steroids (Corticosteroids)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph13-009",
@@ -955,8 +952,7 @@
       ],
       "topicId": "opioid-agonists",
       "topicName": "Opioid Agonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph30-009",
@@ -1003,8 +999,7 @@
       ],
       "topicId": "opioid-agonists",
       "topicName": "Opioid Agonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph30-010",
@@ -1098,8 +1093,7 @@
       ],
       "topicId": "opioid-agonists",
       "topicName": "Opioid Agonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph30-012",
@@ -1146,8 +1140,7 @@
       ],
       "topicId": "opioid-agonists",
       "topicName": "Opioid Agonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph29-001",
@@ -1242,8 +1235,7 @@
       ],
       "topicId": "opioid-antagonists",
       "topicName": "Opioid Antagonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph29-003",
@@ -1338,8 +1330,7 @@
       ],
       "topicId": "opioid-antagonists",
       "topicName": "Opioid Antagonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph29-005",
@@ -1386,8 +1377,7 @@
       ],
       "topicId": "opioid-antagonists",
       "topicName": "Opioid Antagonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph29-006",
@@ -1718,8 +1708,7 @@
       ],
       "topicId": "opioid-antagonists",
       "topicName": "Opioid Antagonists",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph43-001",
@@ -1909,8 +1898,7 @@
       ],
       "topicId": "fluoroquinolones-dna-gyrase-inhibitors",
       "topicName": "Fluoroquinolones (DNA Gyrase inhibitors)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph43-005",
@@ -2149,8 +2137,7 @@
       ],
       "topicId": "fluoroquinolones-dna-gyrase-inhibitors",
       "topicName": "Fluoroquinolones (DNA Gyrase inhibitors)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph43-010",
@@ -2197,8 +2184,7 @@
       ],
       "topicId": "fluoroquinolones-dna-gyrase-inhibitors",
       "topicName": "Fluoroquinolones (DNA Gyrase inhibitors)",
-      "tier": "core",
-      "hy": true
+      "tier": "core"
     },
     {
       "id": "ph43-011",
